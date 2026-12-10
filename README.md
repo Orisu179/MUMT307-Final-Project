@@ -1,0 +1,19 @@
+# OKConvolution
+
+**OKConvolution** is a real-time impulse response (IR) convolution effect plug-in for Wwise. It lets sound designers place audio inside realistic or creative acoustic spaces by applying custom `.wav` impulse responses directly on busses or audio objects.
+
+## What It Does
+
+- **Real-Time Convolution & Acoustic Modeling:** Processes incoming audio in real time using custom `.wav` impulse response files, supporting mono and multi-channel audio as well as offline rendering.
+- **Multi-Slot IR Switching:** Stores up to **4 IR slots (`0–3`)** per plug-in instance so audio can transition dynamically between different spaces or acoustic characters during gameplay.
+- **Automatic IR Preparation:** Imports standard `.wav` files in Wwise Authoring, adapts them to the target platform's sample rate, and balances their perceived loudness so switching between short and long IRs stays consistent.
+- **Live Authoring Iteration:** Detects updated IR files in Wwise Authoring while audio is playing, allowing rapid auditioning without restarting playback.
+
+## Controls
+
+| Control | Range | RTPC | Description |
+| :--- | :--- | :--- | :--- |
+| **Browse IR (.wav)...** | — | — | Assigns a `.wav` impulse response file to the currently selected **Active IR Slot**. |
+| **Active IR Slot** | `0 – 3` | Yes | Selects which of the 4 loaded IR slots is active. |
+| **Dry Wet Mix** | `0.001 – 100%` | Yes | Blends between the original dry audio and the convolved wet signal. |
+| **Cross Fade Time** | `0.01 – 1000 ms` | No | Sets the transition duration when switching between IR slots. |
